@@ -62,3 +62,12 @@ CP-08	Estándar
 Edad: 40, Ingresos: 15.000 
 
 Caso de salida por defecto (Else final).
+
+
+
+## 3. Herramientas y Configuración
+El proyecto se gestiona con Maven y utiliza los siguientes plugins configurados en el pom.xml:
+
+JUnit 5 (Jupiter 5.10.0): Framework de pruebas unitarias moderno que permite tests parametrizados (@ParameterizedTest).
+Maven Surefire Plugin (3.2.2): Gestiona el ciclo de vida de los tests y genera reportes HTML.
+JaCoCo Maven Plugin (0.8.11): Analiza la cobertura de código (instrucciones y ramas). Se ha configurado una regla de ejecución (check) que falla la build si la cobertura es inferior al 75%.
