@@ -71,3 +71,9 @@ El proyecto se gestiona con Maven y utiliza los siguientes plugins configurados 
 JUnit 5 (Jupiter 5.10.0): Framework de pruebas unitarias moderno que permite tests parametrizados (@ParameterizedTest).
 Maven Surefire Plugin (3.2.2): Gestiona el ciclo de vida de los tests y genera reportes HTML.
 JaCoCo Maven Plugin (0.8.11): Analiza la cobertura de código (instrucciones y ramas). Se ha configurado una regla de ejecución (check) que falla la build si la cobertura es inferior al 75%.
+
+## Informe Jacoco
+<img width="1299" height="313" alt="image" src="https://github.com/user-attachments/assets/178ca561-1f6a-4095-a8a0-dba020403310" />
+
+## Informe Surefire
+<img width="1694" height="841" alt="image" src="https://github.com/user-attachments/assets/0cc96e51-1765-482c-9f65-c2c4abdfdc07" />
