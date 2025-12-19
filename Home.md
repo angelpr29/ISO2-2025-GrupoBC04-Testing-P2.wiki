@@ -4,5 +4,8 @@ Grupo de Prácticas: BC04
 Autores:
 
 Ángel Prado Aranda: Implementación del código, configuración de Maven y diseño de Tests.
+
 Pablo Mateos Aparicio Rodríguez: Documentación, ejecución de pruebas y análisis de informes.
+
 Sergio Rojo Nielfa: Implementación del código.
+
